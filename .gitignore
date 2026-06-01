@@ -1,0 +1,10 @@
+data/raw/*
+data/processed/*
+data/spatial/*
+*.h5ad
+*.h5
+*.loom
+*.gz
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
