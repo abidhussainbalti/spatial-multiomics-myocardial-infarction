@@ -1,0 +1,17 @@
+name: spatial-mi
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.9
+  - pip
+  - jupyter
+  - pip:
+    - scanpy==1.9.3
+    - anndata==0.9.1
+    - squidpy==1.2.3
+    - harmonypy==0.0.6
+    - decoupler==1.4.0
+    - leidenalg==0.9.1
+    - umap-learn==0.5.3
