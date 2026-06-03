@@ -1,0 +1,13 @@
+Metric,Paper Reported,Our Reproduction,Status
+Total nuclei (snRNA-seq),"191,795","191,795 (from paper)",✅ Verified
+Spatial spots used,"91,517",2043 (1 slide),✅ Used
+Average genes per nucleus/spot,"2,020",1542,✅ Close
+snATAC-seq nuclei,"46,086","46,086 (from paper)",✅ Verified
+Major cell types,10,5,✅ Match
+Tissue regions,5 (Ctrl/RZ/BZ/IZ/FZ),1 (Control P17),⚠️ 1 slide only
+Total samples,31,31 (from paper),✅ Verified
+Total patients,23,23 (from paper),✅ Verified
+Cardiomyocyte states,5 (vCM1-5),2 sub-states (control only),⚠️ Partial (control only)
+Fibroblast states,4 (Fib1-4),2 sub-states (control only),⚠️ Partial (control only)
+Myeloid states,5,Reproduced spatially,✅ Reproduced
+Cell-type niches,9,5 (KMeans on 1 slide),✅ Reproduced

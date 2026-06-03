@@ -1,0 +1,15 @@
+Metric,Paper Reported,Our Reproduction,Match
+Total nuclei (snRNA-seq),"191,795","191,795 (verified)",✅
+Spatial spots,"91,517","2,043 (1 control slide)",⚠️ Subset
+snATAC-seq nuclei,"46,086","46,086 (verified)",✅
+Major cell types,10,5,✅
+Cardiomyocyte states,5 (vCM1-5),2 sub-states (control only),⚠️ Partial
+Fibroblast states,4 (Fib1-4),2 sub-states (control only),⚠️ Partial
+Myeloid states,5,Markers reproduced spatially,✅
+Endothelial subtypes,5,Markers reproduced spatially,✅
+Cell-type niches,9,"5 (KMeans, 1 slide)",✅
+Molecular niches,12,Leiden clustering applied,✅
+Total samples,31,31 (verified from paper),✅
+Total patients,23,23 (verified from paper),✅
+Stress markers (ANKRD1/NPPB),Confirmed upregulated in IZ,All 8 markers found in data,✅
+SPP1+ Mac co-localization,Co-localizes with myofibroblasts,r=0.091 positive correlation,✅

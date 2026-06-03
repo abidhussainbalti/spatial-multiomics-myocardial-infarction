@@ -1,0 +1,9 @@
+Cell Type,Key Markers (Paper),Location (Paper),Key Finding
+Fib1 (Progenitor),"SCARA5, KLF4",Control/Remote,Resting state
+Fib2 (Myofibroblast),"POSTN, COL1A1, TEAD3",Ischaemic/Fibrotic,Activated — drives fibrosis
+Fib3,"RUNX1, RUNX2",Border Zone,Intermediate
+Fib4,"FN1, THBS1",All zones,Stress response
+LYVE1+ Mac,"LYVE1, FOLR2",Control/Remote,Resident macrophage
+CCL18+ Mac,"CCL18, TREM2",All zones,Intermediate
+SPP1+ Mac,"SPP1, CD36",Ischaemic/Fibrotic,Co-localizes with myofibroblasts
+Monocytes,"CCR2, S100A8",Ischaemic,Recruited from blood
