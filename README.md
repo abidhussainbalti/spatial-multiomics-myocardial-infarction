@@ -5,7 +5,7 @@
 **Original Data:** [Zenodo 6578047](https://zenodo.org/record/6578047)  
 **Original Code:** [GitHub - saezlab/visium_heart](https://github.com/saezlab/visium_heart)
 
----
+```
 
 ## 🗂️ Repository Structure
 spatial-multiomics-MI/
@@ -26,9 +26,9 @@ spatial-multiomics-MI/
 │   └── environment.yml               # Conda environment
 📄 **Original Paper:** https://pubmed.ncbi.nlm.nih.gov/35948637/
 
----
+```
 
-## 🧠 Plain Language Summary — What is this paper about?
+## 🧠 Summary — What is this paper about?
 
 Imagine your heart is like a city. Each neighbourhood has different types of buildings — some are power plants (heart muscle cells that pump blood), some are roads (blood vessels), some are repair crews (immune cells), and some are construction workers (fibroblast cells that build scar tissue).
 
@@ -123,12 +123,15 @@ Fresh frozen heart tissue was collected at surgery. 10-micrometre cryosections w
 - This converts the ~4-cell average per spot into estimated proportions of each cell type
 
 ### Step 5 — Multi-Modal Integration
+```
 This is the key innovation of the paper. The three data types were linked together:
 snRNA-seq  ──────────────────────────────────────────┐
 Label transfer + co-embedding              │
 snATAC-seq ──────────────────────────────────────────┤──→ Cell states + GRN
 Cell2location deconvolution                │
 Spatial    ──────────────────────────────────────────┘──→ Spatial context
+
+```
 
 ### Step 6 — Cell-Type Niche Definition
 Spatial spots were clustered based on their **cell-type composition** (not gene expression). This identified 9 recurring structural patterns called **cell-type niches** — like myogenic niches (cardiomyocyte-rich), inflammatory niches (myeloid-rich), and fibrotic niches (fibroblast-rich).
